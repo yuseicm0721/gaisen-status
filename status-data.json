@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceMonitoring": "cloudflare",
-  "generatedAt": "2026-12-02T14:30:49.498Z",
+  "generatedAt": "2026-12-02T15:30:49.542Z",
   "intervalMinutes": 5,
   "service": {
     "slug": "gaisen-now",
@@ -10,8 +10,8 @@
     "url": "https://gaisen.1mr.jp/",
     "status": "up",
     "code": 200,
-    "responseTime": 1693,
-    "checkedAt": "2026-12-02T14:30:49.498Z",
+    "responseTime": 1891,
+    "checkedAt": "2026-12-02T15:30:49.542Z",
     "startedAt": "2026-11-15T13:43:23.304Z",
     "historyStartedAt": "2026-08-18T00:00:00.000Z",
     "periods": [
@@ -33,22 +33,11 @@
     ],
     "days": [
       {
-        "date": "2026-09-02",
-        "checks": null,
-        "failed": 0,
-        "upSeconds": 1750.502,
-        "observedSeconds": 1750.502,
-        "partialSeconds": 0,
-        "sources": [
-          "uptimerobot"
-        ]
-      },
-      {
         "date": "2026-09-03",
         "checks": null,
         "failed": 0,
-        "upSeconds": 86400,
-        "observedSeconds": 86400,
+        "upSeconds": 84550.458,
+        "observedSeconds": 84550.458,
         "partialSeconds": 0,
         "sources": [
           "uptimerobot"
@@ -1037,10 +1026,21 @@
       },
       {
         "date": "2026-12-02",
-        "checks": 283,
+        "checks": 288,
         "failed": 5,
-        "upSeconds": 83173.561,
-        "observedSeconds": 84649.49799999999,
+        "upSeconds": 84924.063,
+        "observedSeconds": 86400,
+        "partialSeconds": 0,
+        "sources": [
+          "cloudflare"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "checks": 7,
+        "failed": 0,
+        "upSeconds": 1849.542,
+        "observedSeconds": 1849.542,
         "partialSeconds": 0,
         "sources": [
           "cloudflare"
@@ -1056,8 +1056,8 @@
       "url": "https://gaisen.1mr.jp/",
       "status": "up",
       "code": 200,
-      "responseTime": 1693,
-      "checkedAt": "2026-12-02T14:30:49.498Z",
+      "responseTime": 1891,
+      "checkedAt": "2026-12-02T15:30:49.542Z",
       "startedAt": "2026-11-15T13:43:23.304Z",
       "historyStartedAt": "2026-08-18T00:00:00.000Z",
       "periods": [
@@ -1079,22 +1079,11 @@
       ],
       "days": [
         {
-          "date": "2026-09-02",
-          "checks": null,
-          "failed": 0,
-          "upSeconds": 1750.502,
-          "observedSeconds": 1750.502,
-          "partialSeconds": 0,
-          "sources": [
-            "uptimerobot"
-          ]
-        },
-        {
           "date": "2026-09-03",
           "checks": null,
           "failed": 0,
-          "upSeconds": 86400,
-          "observedSeconds": 86400,
+          "upSeconds": 84550.458,
+          "observedSeconds": 84550.458,
           "partialSeconds": 0,
           "sources": [
             "uptimerobot"
@@ -2083,10 +2072,21 @@
         },
         {
           "date": "2026-12-02",
-          "checks": 283,
+          "checks": 288,
           "failed": 5,
-          "upSeconds": 83173.561,
-          "observedSeconds": 84649.49799999999,
+          "upSeconds": 84924.063,
+          "observedSeconds": 86400,
+          "partialSeconds": 0,
+          "sources": [
+            "cloudflare"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "checks": 7,
+          "failed": 0,
+          "upSeconds": 1849.542,
+          "observedSeconds": 1849.542,
           "partialSeconds": 0,
           "sources": [
             "cloudflare"
