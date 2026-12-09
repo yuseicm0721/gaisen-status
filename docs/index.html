@@ -7,27 +7,29 @@
   <meta name="description" content="ガイセンNOWの稼働状況と、障害・メンテナンスのお知らせをご確認いただけます。">
   <link rel="canonical" href="https://gaisen.1mr.jp/status">
   <link rel="icon" href="/status/assets/brand-logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/status/base.css">
-  <link rel="stylesheet" href="/status/status.css">
-  <script src="/status/menu.js" defer></script>
+  <link rel="stylesheet" href="/status/base.css?v=20261209ui">
+  <link rel="stylesheet" href="/status/status.css?v=20261209ui">
+  <script src="/status/menu.js?v=20261209ui" defer></script>
   <script src="/status/status.js" type="module"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">本文へスキップ</a>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
   <header class="site-header">
     <div class="header-container">
         <a class="brand" href="/" aria-label="ガイセンNOW ホーム"><span class="brand-icon"><img src="/status/assets/brand-logo.svg" width="42" height="42" alt=""></span><span class="brand-wordmark">ガイセン<span>NOW</span></span></a>
-        <button class="menu-toggle" aria-label="メニューを開く" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav id="site-nav" aria-label="メインナビゲーション">
+        <button type="button" class="menu-toggle" aria-label="メニューを開く" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav id="site-nav" class="site-navigation" aria-label="メインナビゲーション">
             <a href="/">街宣を探す</a>
+            <a href="/elections">選挙特設</a>
             <a href="/news">ニュース</a>
             <a href="/about">このサイトについて</a>
+            <a href="/organizer-guide">政治家・政党関係者の方へ</a>
             <a class="nav-action" href="/provide">情報を提供する <span aria-hidden="true">↗</span></a>
         </nav>
     </div>
 </header>
 
-  <main class="container status-main" id="main">
+  <main class="container status-main" id="main-content" tabindex="-1">
     <section class="status-hero" aria-labelledby="page-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>SERVICE STATUS</p>
@@ -89,6 +91,8 @@
             </div>
         </div>
         <nav aria-label="フッターナビゲーション">
+            <a href="/about#how-to">使い方</a><a href="/about">このサイトについて</a>
+            <a href="/organizer-guide">政治家・政党関係者の方へ</a>
             <a href="/join">情報提供について</a><a href="/contact">お問い合わせ</a>
             <a href="/privacy-policy">プライバシーポリシー</a><a href="/terms">利用規約</a>
             <a href="/status" aria-current="page">稼働状況</a>
