@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceMonitoring": "cloudflare",
-  "generatedAt": "2026-12-16T04:25:53.483Z",
+  "generatedAt": "2026-12-16T05:25:49.802Z",
   "intervalMinutes": 5,
   "service": {
     "slug": "gaisen-now",
@@ -10,8 +10,8 @@
     "url": "https://gaisen.1mr.jp/",
     "status": "up",
     "code": 200,
-    "responseTime": 762,
-    "checkedAt": "2026-12-16T04:25:53.483Z",
+    "responseTime": 2052,
+    "checkedAt": "2026-12-16T05:25:49.802Z",
     "startedAt": "2026-11-15T13:43:23.304Z",
     "historyStartedAt": "2026-08-18T00:00:00.000Z",
     "periods": [
@@ -22,7 +22,7 @@
       },
       {
         "days": 7,
-        "uptime": 98.792,
+        "uptime": 99.084,
         "observedSeconds": 604800
       },
       {
@@ -35,9 +35,9 @@
       {
         "date": "2026-09-16",
         "checks": null,
-        "failed": 1,
-        "upSeconds": 37742.517,
-        "observedSeconds": 38046.517,
+        "failed": 0,
+        "upSeconds": 34450.198,
+        "observedSeconds": 34450.198,
         "partialSeconds": 0,
         "sources": [
           "uptimerobot"
@@ -1037,10 +1037,10 @@
       },
       {
         "date": "2026-12-16",
-        "checks": 162,
+        "checks": 174,
         "failed": 0,
-        "upSeconds": 48353.483,
-        "observedSeconds": 48353.483,
+        "upSeconds": 51949.802,
+        "observedSeconds": 51949.802,
         "partialSeconds": 0,
         "sources": [
           "cloudflare"
@@ -1056,8 +1056,8 @@
       "url": "https://gaisen.1mr.jp/",
       "status": "up",
       "code": 200,
-      "responseTime": 762,
-      "checkedAt": "2026-12-16T04:25:53.483Z",
+      "responseTime": 2052,
+      "checkedAt": "2026-12-16T05:25:49.802Z",
       "startedAt": "2026-11-15T13:43:23.304Z",
       "historyStartedAt": "2026-08-18T00:00:00.000Z",
       "periods": [
@@ -1068,7 +1068,7 @@
         },
         {
           "days": 7,
-          "uptime": 98.792,
+          "uptime": 99.084,
           "observedSeconds": 604800
         },
         {
@@ -1081,9 +1081,9 @@
         {
           "date": "2026-09-16",
           "checks": null,
-          "failed": 1,
-          "upSeconds": 37742.517,
-          "observedSeconds": 38046.517,
+          "failed": 0,
+          "upSeconds": 34450.198,
+          "observedSeconds": 34450.198,
           "partialSeconds": 0,
           "sources": [
             "uptimerobot"
@@ -2083,10 +2083,10 @@
         },
         {
           "date": "2026-12-16",
-          "checks": 162,
+          "checks": 174,
           "failed": 0,
-          "upSeconds": 48353.483,
-          "observedSeconds": 48353.483,
+          "upSeconds": 51949.802,
+          "observedSeconds": 51949.802,
           "partialSeconds": 0,
           "sources": [
             "cloudflare"
