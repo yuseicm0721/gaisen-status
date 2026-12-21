@@ -1,33 +1,33 @@
 {
   "version": 1,
   "sourceMonitoring": "cloudflare",
-  "generatedAt": "2026-12-21T21:26:02.889Z",
+  "generatedAt": "2026-12-21T22:25:50.939Z",
   "intervalMinutes": 5,
   "service": {
     "slug": "gaisen-now",
     "name": "ガイセンNOW",
     "description": "街宣情報・ニュースを提供するガイセンNOW",
     "url": "https://gaisen.1mr.jp/",
-    "status": "down",
-    "code": 0,
-    "responseTime": 5000,
-    "checkedAt": "2026-12-21T21:26:02.889Z",
+    "status": "up",
+    "code": 200,
+    "responseTime": 3280,
+    "checkedAt": "2026-12-21T22:25:50.939Z",
     "startedAt": "2026-11-15T13:43:23.304Z",
     "historyStartedAt": "2026-08-18T00:00:00.000Z",
     "periods": [
       {
         "days": 1,
-        "uptime": 99.333,
+        "uptime": 98.666,
         "observedSeconds": 86400
       },
       {
         "days": 7,
-        "uptime": 99.141,
+        "uptime": 99.046,
         "observedSeconds": 604800
       },
       {
         "days": 30,
-        "uptime": 98.226,
+        "uptime": 98.204,
         "observedSeconds": 2592000
       }
     ],
@@ -36,8 +36,8 @@
         "date": "2026-09-22",
         "checks": null,
         "failed": 0,
-        "upSeconds": 63237.111,
-        "observedSeconds": 63237.111,
+        "upSeconds": 59649.061,
+        "observedSeconds": 59649.061,
         "partialSeconds": 0,
         "sources": [
           "uptimerobot"
@@ -1037,10 +1037,10 @@
       },
       {
         "date": "2026-12-22",
-        "checks": 78,
-        "failed": 1,
-        "upSeconds": 23162.889,
-        "observedSeconds": 23162.889,
+        "checks": 90,
+        "failed": 2,
+        "upSeconds": 26173.945999999996,
+        "observedSeconds": 26750.939,
         "partialSeconds": 0,
         "sources": [
           "cloudflare"
@@ -1054,26 +1054,26 @@
       "name": "ガイセンNOW",
       "description": "街宣情報・ニュースを提供するガイセンNOW",
       "url": "https://gaisen.1mr.jp/",
-      "status": "down",
-      "code": 0,
-      "responseTime": 5000,
-      "checkedAt": "2026-12-21T21:26:02.889Z",
+      "status": "up",
+      "code": 200,
+      "responseTime": 3280,
+      "checkedAt": "2026-12-21T22:25:50.939Z",
       "startedAt": "2026-11-15T13:43:23.304Z",
       "historyStartedAt": "2026-08-18T00:00:00.000Z",
       "periods": [
         {
           "days": 1,
-          "uptime": 99.333,
+          "uptime": 98.666,
           "observedSeconds": 86400
         },
         {
           "days": 7,
-          "uptime": 99.141,
+          "uptime": 99.046,
           "observedSeconds": 604800
         },
         {
           "days": 30,
-          "uptime": 98.226,
+          "uptime": 98.204,
           "observedSeconds": 2592000
         }
       ],
@@ -1082,8 +1082,8 @@
           "date": "2026-09-22",
           "checks": null,
           "failed": 0,
-          "upSeconds": 63237.111,
-          "observedSeconds": 63237.111,
+          "upSeconds": 59649.061,
+          "observedSeconds": 59649.061,
           "partialSeconds": 0,
           "sources": [
             "uptimerobot"
@@ -2083,10 +2083,10 @@
         },
         {
           "date": "2026-12-22",
-          "checks": 78,
-          "failed": 1,
-          "upSeconds": 23162.889,
-          "observedSeconds": 23162.889,
+          "checks": 90,
+          "failed": 2,
+          "upSeconds": 26173.945999999996,
+          "observedSeconds": 26750.939,
           "partialSeconds": 0,
           "sources": [
             "cloudflare"
@@ -2097,6 +2097,23 @@
   ],
   "incidents": [
     {
+      "id": "cloudflare-1797888962818",
+      "source": "cloudflare",
+      "type": "incident",
+      "services": [
+        "ガイセンNOW"
+      ],
+      "title": null,
+      "state": "closed",
+      "startedAt": "2026-12-21T21:36:02.818Z",
+      "resolvedAt": "2026-12-21T21:40:50.430Z",
+      "code": 0,
+      "codes": [
+        0
+      ],
+      "status": "down"
+    },
+    {
       "id": "cloudflare-1797888362889",
       "source": "cloudflare",
       "type": "incident",
@@ -2104,9 +2121,9 @@
         "ガイセンNOW"
       ],
       "title": null,
-      "state": "open",
+      "state": "closed",
       "startedAt": "2026-12-21T21:26:02.889Z",
-      "resolvedAt": null,
+      "resolvedAt": "2026-12-21T21:30:52.270Z",
       "code": 0,
       "codes": [
         0
