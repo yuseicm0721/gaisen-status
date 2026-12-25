@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceMonitoring": "cloudflare",
-  "generatedAt": "2026-12-25T06:35:50.606Z",
+  "generatedAt": "2026-12-25T07:25:50.798Z",
   "intervalMinutes": 5,
   "service": {
     "slug": "gaisen-now",
@@ -10,24 +10,24 @@
     "url": "https://gaisen.1mr.jp/",
     "status": "up",
     "code": 200,
-    "responseTime": 2909,
-    "checkedAt": "2026-12-25T06:35:50.606Z",
+    "responseTime": 3124,
+    "checkedAt": "2026-12-25T07:25:50.798Z",
     "startedAt": "2026-11-15T13:43:23.304Z",
     "historyStartedAt": "2026-08-18T00:00:00.000Z",
     "periods": [
       {
         "days": 1,
-        "uptime": 99.333,
+        "uptime": 99.001,
         "observedSeconds": 86400
       },
       {
         "days": 7,
-        "uptime": 98.514,
+        "uptime": 98.466,
         "observedSeconds": 604800
       },
       {
         "days": 30,
-        "uptime": 98.299,
+        "uptime": 98.288,
         "observedSeconds": 2592000
       }
     ],
@@ -36,8 +36,8 @@
         "date": "2026-09-25",
         "checks": null,
         "failed": 0,
-        "upSeconds": 30249.394,
-        "observedSeconds": 30249.394,
+        "upSeconds": 27249.202,
+        "observedSeconds": 27249.202,
         "partialSeconds": 0,
         "sources": [
           "uptimerobot"
@@ -1037,10 +1037,10 @@
       },
       {
         "date": "2026-12-25",
-        "checks": 188,
-        "failed": 2,
-        "upSeconds": 55574.733,
-        "observedSeconds": 56150.606,
+        "checks": 198,
+        "failed": 3,
+        "upSeconds": 58287.278,
+        "observedSeconds": 59150.797999999995,
         "partialSeconds": 0,
         "sources": [
           "cloudflare"
@@ -1056,24 +1056,24 @@
       "url": "https://gaisen.1mr.jp/",
       "status": "up",
       "code": 200,
-      "responseTime": 2909,
-      "checkedAt": "2026-12-25T06:35:50.606Z",
+      "responseTime": 3124,
+      "checkedAt": "2026-12-25T07:25:50.798Z",
       "startedAt": "2026-11-15T13:43:23.304Z",
       "historyStartedAt": "2026-08-18T00:00:00.000Z",
       "periods": [
         {
           "days": 1,
-          "uptime": 99.333,
+          "uptime": 99.001,
           "observedSeconds": 86400
         },
         {
           "days": 7,
-          "uptime": 98.514,
+          "uptime": 98.466,
           "observedSeconds": 604800
         },
         {
           "days": 30,
-          "uptime": 98.299,
+          "uptime": 98.288,
           "observedSeconds": 2592000
         }
       ],
@@ -1082,8 +1082,8 @@
           "date": "2026-09-25",
           "checks": null,
           "failed": 0,
-          "upSeconds": 30249.394,
-          "observedSeconds": 30249.394,
+          "upSeconds": 27249.202,
+          "observedSeconds": 27249.202,
           "partialSeconds": 0,
           "sources": [
             "uptimerobot"
@@ -2083,10 +2083,10 @@
         },
         {
           "date": "2026-12-25",
-          "checks": 188,
-          "failed": 2,
-          "upSeconds": 55574.733,
-          "observedSeconds": 56150.606,
+          "checks": 198,
+          "failed": 3,
+          "upSeconds": 58287.278,
+          "observedSeconds": 59150.797999999995,
           "partialSeconds": 0,
           "sources": [
             "cloudflare"
@@ -2096,6 +2096,23 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare-1798182362748",
+      "source": "cloudflare",
+      "type": "incident",
+      "services": [
+        "ガイセンNOW"
+      ],
+      "title": null,
+      "state": "closed",
+      "startedAt": "2026-12-25T07:06:02.748Z",
+      "resolvedAt": "2026-12-25T07:10:50.395Z",
+      "code": 0,
+      "codes": [
+        0
+      ],
+      "status": "down"
+    },
     {
       "id": "cloudflare-1798161962682",
       "source": "cloudflare",
