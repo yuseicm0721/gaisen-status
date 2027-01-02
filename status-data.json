@@ -1,7 +1,7 @@
 {
   "version": 1,
   "sourceMonitoring": "cloudflare",
-  "generatedAt": "2027-01-02T04:25:50.404Z",
+  "generatedAt": "2027-01-02T05:25:50.778Z",
   "intervalMinutes": 5,
   "service": {
     "slug": "gaisen-now",
@@ -10,24 +10,24 @@
     "url": "https://gaisen.1mr.jp/",
     "status": "up",
     "code": 200,
-    "responseTime": 2794,
-    "checkedAt": "2027-01-02T04:25:50.404Z",
+    "responseTime": 3071,
+    "checkedAt": "2027-01-02T05:25:50.778Z",
     "startedAt": "2026-11-15T13:43:23.304Z",
     "historyStartedAt": "2026-08-18T00:00:00.000Z",
     "periods": [
       {
         "days": 1,
-        "uptime": 97.601,
+        "uptime": 95.546,
         "observedSeconds": 86400
       },
       {
         "days": 7,
-        "uptime": 98.94,
+        "uptime": 98.647,
         "observedSeconds": 604800
       },
       {
         "days": 30,
-        "uptime": 98.752,
+        "uptime": 98.683,
         "observedSeconds": 2592000
       }
     ],
@@ -36,8 +36,8 @@
         "date": "2026-10-03",
         "checks": null,
         "failed": 0,
-        "upSeconds": 38049.596,
-        "observedSeconds": 38049.596,
+        "upSeconds": 34449.222,
+        "observedSeconds": 34449.222,
         "partialSeconds": 0,
         "sources": [
           "uptimerobot"
@@ -1037,10 +1037,10 @@
       },
       {
         "date": "2027-01-02",
-        "checks": 162,
-        "failed": 6,
-        "upSeconds": 46565.920999999995,
-        "observedSeconds": 48350.403999999995,
+        "checks": 174,
+        "failed": 12,
+        "upSeconds": 48390.958000000006,
+        "observedSeconds": 51950.778000000006,
         "partialSeconds": 0,
         "sources": [
           "cloudflare"
@@ -1056,24 +1056,24 @@
       "url": "https://gaisen.1mr.jp/",
       "status": "up",
       "code": 200,
-      "responseTime": 2794,
-      "checkedAt": "2027-01-02T04:25:50.404Z",
+      "responseTime": 3071,
+      "checkedAt": "2027-01-02T05:25:50.778Z",
       "startedAt": "2026-11-15T13:43:23.304Z",
       "historyStartedAt": "2026-08-18T00:00:00.000Z",
       "periods": [
         {
           "days": 1,
-          "uptime": 97.601,
+          "uptime": 95.546,
           "observedSeconds": 86400
         },
         {
           "days": 7,
-          "uptime": 98.94,
+          "uptime": 98.647,
           "observedSeconds": 604800
         },
         {
           "days": 30,
-          "uptime": 98.752,
+          "uptime": 98.683,
           "observedSeconds": 2592000
         }
       ],
@@ -1082,8 +1082,8 @@
           "date": "2026-10-03",
           "checks": null,
           "failed": 0,
-          "upSeconds": 38049.596,
-          "observedSeconds": 38049.596,
+          "upSeconds": 34449.222,
+          "observedSeconds": 34449.222,
           "partialSeconds": 0,
           "sources": [
             "uptimerobot"
@@ -2083,10 +2083,10 @@
         },
         {
           "date": "2027-01-02",
-          "checks": 162,
-          "failed": 6,
-          "upSeconds": 46565.920999999995,
-          "observedSeconds": 48350.403999999995,
+          "checks": 174,
+          "failed": 12,
+          "upSeconds": 48390.958000000006,
+          "observedSeconds": 51950.778000000006,
           "partialSeconds": 0,
           "sources": [
             "cloudflare"
@@ -2096,6 +2096,40 @@
     }
   ],
   "incidents": [
+    {
+      "id": "cloudflare-1798866062703",
+      "source": "cloudflare",
+      "type": "incident",
+      "services": [
+        "ガイセンNOW"
+      ],
+      "title": null,
+      "state": "closed",
+      "startedAt": "2027-01-02T05:01:02.703Z",
+      "resolvedAt": "2027-01-02T05:15:50.281Z",
+      "code": 0,
+      "codes": [
+        0
+      ],
+      "status": "down"
+    },
+    {
+      "id": "cloudflare-1798864562635",
+      "source": "cloudflare",
+      "type": "incident",
+      "services": [
+        "ガイセンNOW"
+      ],
+      "title": null,
+      "state": "closed",
+      "startedAt": "2027-01-02T04:36:02.635Z",
+      "resolvedAt": "2027-01-02T04:50:50.394Z",
+      "code": 0,
+      "codes": [
+        0
+      ],
+      "status": "down"
+    },
     {
       "id": "cloudflare-1798862147748",
       "source": "cloudflare",
